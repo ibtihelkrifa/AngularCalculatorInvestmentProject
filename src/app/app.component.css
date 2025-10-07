@@ -1,0 +1,5 @@
+:host {
+  display: block;
+  background-color: rgb(9, 51, 9);
+  min-height: 100vh; /* pour que ça prenne toute la hauteur de la fenêtre */
+}
